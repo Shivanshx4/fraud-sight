@@ -1,0 +1,1215 @@
+{
+    "models_performance": [
+        {
+            "model": "XGBoost",
+            "accuracy": 0.94,
+            "precision": 0.92,
+            "recall": 0.95,
+            "f1": 0.93,
+            "roc_auc": 0.97
+        },
+        {
+            "model": "Random Forest",
+            "accuracy": 0.92,
+            "precision": 0.9,
+            "recall": 0.93,
+            "f1": 0.91,
+            "roc_auc": 0.95
+        },
+        {
+            "model": "GBM",
+            "accuracy": 0.91,
+            "precision": 0.89,
+            "recall": 0.92,
+            "f1": 0.9,
+            "roc_auc": 0.94
+        },
+        {
+            "model": "Decision Tree",
+            "accuracy": 0.85,
+            "precision": 0.82,
+            "recall": 0.88,
+            "f1": 0.85,
+            "roc_auc": 0.89
+        },
+        {
+            "model": "GLM",
+            "accuracy": 0.82,
+            "precision": 0.79,
+            "recall": 0.85,
+            "f1": 0.82,
+            "roc_auc": 0.86
+        },
+        {
+            "model": "Naive Bayes",
+            "accuracy": 0.78,
+            "precision": 0.75,
+            "recall": 0.81,
+            "f1": 0.78,
+            "roc_auc": 0.82
+        }
+    ],
+    "live_claims": [
+        {
+            "claim_id": "CLM-94200",
+            "patient_age": 35,
+            "procedure": "Coronary Bypass",
+            "amount": 22488.56,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 17:46:28",
+            "fraud_probability": 0.338,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-36407",
+            "patient_age": 80,
+            "procedure": "MRI Scan",
+            "amount": 3297.26,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 17:44:28",
+            "fraud_probability": 0.064,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-15364",
+            "patient_age": 61,
+            "procedure": "Coronary Bypass",
+            "amount": 23986.55,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 17:43:28",
+            "fraud_probability": 0.399,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-99306",
+            "patient_age": 44,
+            "procedure": "Appendectomy",
+            "amount": 17611.46,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 17:16:28",
+            "fraud_probability": 0.143,
+            "is_flagged": false,
+            "triggers_hit": [
+                "Distance Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-64657",
+            "patient_age": 43,
+            "procedure": "Knee Replacement",
+            "amount": 4317.49,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 17:10:28",
+            "fraud_probability": 0.304,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-84917",
+            "patient_age": 28,
+            "procedure": "Cataract Surgery",
+            "amount": 19299.78,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 16:47:28",
+            "fraud_probability": 0.377,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-92639",
+            "patient_age": 53,
+            "procedure": "Knee Replacement",
+            "amount": 24052.84,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 16:31:28",
+            "fraud_probability": 0.291,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-66979",
+            "patient_age": 70,
+            "procedure": "Appendectomy",
+            "amount": 15003.31,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 16:14:28",
+            "fraud_probability": 0.914,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Close Proximity Trigger",
+                "Distance Trigger",
+                "Treatment Date Validity"
+            ]
+        },
+        {
+            "claim_id": "CLM-19167",
+            "patient_age": 25,
+            "procedure": "MRI Scan",
+            "amount": 18374.03,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 16:08:28",
+            "fraud_probability": 0.364,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-73071",
+            "patient_age": 82,
+            "procedure": "Cataract Surgery",
+            "amount": 18855.08,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 16:00:28",
+            "fraud_probability": 0.287,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-86749",
+            "patient_age": 49,
+            "procedure": "Appendectomy",
+            "amount": 22051.2,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 15:59:28",
+            "fraud_probability": 0.02,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-61425",
+            "patient_age": 47,
+            "procedure": "Knee Replacement",
+            "amount": 17972.17,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 15:58:28",
+            "fraud_probability": 0.355,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-48060",
+            "patient_age": 67,
+            "procedure": "Knee Replacement",
+            "amount": 22675.23,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 15:42:28",
+            "fraud_probability": 0.249,
+            "is_flagged": false,
+            "triggers_hit": [
+                "Hospital Days Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-21312",
+            "patient_age": 84,
+            "procedure": "MRI Scan",
+            "amount": 11894.36,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 15:19:28",
+            "fraud_probability": 0.131,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-64481",
+            "patient_age": 49,
+            "procedure": "MRI Scan",
+            "amount": 13486.05,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 15:01:28",
+            "fraud_probability": 0.289,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-94416",
+            "patient_age": 40,
+            "procedure": "Knee Replacement",
+            "amount": 8170.63,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 14:53:28",
+            "fraud_probability": 0.121,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-77781",
+            "patient_age": 79,
+            "procedure": "MRI Scan",
+            "amount": 13652.88,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 14:52:28",
+            "fraud_probability": 0.045,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-81253",
+            "patient_age": 52,
+            "procedure": "Appendectomy",
+            "amount": 12581.36,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 14:44:28",
+            "fraud_probability": 0.235,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-64018",
+            "patient_age": 34,
+            "procedure": "Appendectomy",
+            "amount": 14094.37,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 14:27:28",
+            "fraud_probability": 0.019,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-78339",
+            "patient_age": 85,
+            "procedure": "MRI Scan",
+            "amount": 12933.72,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 14:11:28",
+            "fraud_probability": 0.97,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Distance Trigger",
+                "Treatment Date Validity",
+                "Hospital Days Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-18494",
+            "patient_age": 42,
+            "procedure": "Knee Replacement",
+            "amount": 14613.51,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 14:08:28",
+            "fraud_probability": 0.111,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-27065",
+            "patient_age": 60,
+            "procedure": "Appendectomy",
+            "amount": 4380.1,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 14:04:28",
+            "fraud_probability": 0.747,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Gender Trigger",
+                "Age Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-39878",
+            "patient_age": 51,
+            "procedure": "MRI Scan",
+            "amount": 8707.55,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 13:58:28",
+            "fraud_probability": 0.15,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-79018",
+            "patient_age": 51,
+            "procedure": "Cataract Surgery",
+            "amount": 22576.45,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 13:56:28",
+            "fraud_probability": 0.12,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-55170",
+            "patient_age": 63,
+            "procedure": "Appendectomy",
+            "amount": 15337.93,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 13:42:28",
+            "fraud_probability": 0.204,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-54133",
+            "patient_age": 36,
+            "procedure": "Cataract Surgery",
+            "amount": 15498.55,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 13:31:28",
+            "fraud_probability": 0.245,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-50159",
+            "patient_age": 46,
+            "procedure": "Chemotherapy",
+            "amount": 3983.72,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 13:29:28",
+            "fraud_probability": 0.385,
+            "is_flagged": false,
+            "triggers_hit": [
+                "Treatment Date Validity"
+            ]
+        },
+        {
+            "claim_id": "CLM-43158",
+            "patient_age": 46,
+            "procedure": "Knee Replacement",
+            "amount": 12983.0,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 12:47:28",
+            "fraud_probability": 0.142,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-91751",
+            "patient_age": 47,
+            "procedure": "Chemotherapy",
+            "amount": 10838.93,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 12:29:28",
+            "fraud_probability": 0.061,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-60263",
+            "patient_age": 64,
+            "procedure": "Chemotherapy",
+            "amount": 7663.96,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 12:23:28",
+            "fraud_probability": 0.391,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-62970",
+            "patient_age": 58,
+            "procedure": "Cataract Surgery",
+            "amount": 3989.63,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 12:09:28",
+            "fraud_probability": 0.3,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-18414",
+            "patient_age": 80,
+            "procedure": "Chemotherapy",
+            "amount": 6503.92,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 12:06:28",
+            "fraud_probability": 0.166,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-58867",
+            "patient_age": 42,
+            "procedure": "Appendectomy",
+            "amount": 7533.06,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 11:58:28",
+            "fraud_probability": 0.965,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Age Trigger",
+                "Claim Amount Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-88770",
+            "patient_age": 26,
+            "procedure": "Chemotherapy",
+            "amount": 5827.49,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 11:45:28",
+            "fraud_probability": 0.068,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-79725",
+            "patient_age": 42,
+            "procedure": "MRI Scan",
+            "amount": 19798.43,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 11:42:28",
+            "fraud_probability": 0.277,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-29511",
+            "patient_age": 61,
+            "procedure": "Cataract Surgery",
+            "amount": 11422.55,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 10:48:28",
+            "fraud_probability": 0.344,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-99441",
+            "patient_age": 40,
+            "procedure": "MRI Scan",
+            "amount": 2593.3,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 10:39:28",
+            "fraud_probability": 0.038,
+            "is_flagged": false,
+            "triggers_hit": [
+                "Close Proximity Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-64831",
+            "patient_age": 54,
+            "procedure": "Cataract Surgery",
+            "amount": 2444.49,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 10:27:28",
+            "fraud_probability": 0.277,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-82448",
+            "patient_age": 71,
+            "procedure": "Cataract Surgery",
+            "amount": 2755.32,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 09:59:28",
+            "fraud_probability": 0.19,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-15175",
+            "patient_age": 46,
+            "procedure": "Knee Replacement",
+            "amount": 7690.21,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 09:43:28",
+            "fraud_probability": 0.122,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-79457",
+            "patient_age": 58,
+            "procedure": "Chemotherapy",
+            "amount": 7170.95,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 09:05:28",
+            "fraud_probability": 0.376,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-89119",
+            "patient_age": 44,
+            "procedure": "MRI Scan",
+            "amount": 6767.81,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 08:46:28",
+            "fraud_probability": 0.802,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Close Proximity Trigger",
+                "Hospital Days Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-99541",
+            "patient_age": 55,
+            "procedure": "MRI Scan",
+            "amount": 13243.84,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 08:21:28",
+            "fraud_probability": 0.05,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-69112",
+            "patient_age": 80,
+            "procedure": "MRI Scan",
+            "amount": 14251.74,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 08:10:28",
+            "fraud_probability": 0.108,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-16010",
+            "patient_age": 56,
+            "procedure": "Cataract Surgery",
+            "amount": 8865.79,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 07:31:28",
+            "fraud_probability": 0.134,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-25205",
+            "patient_age": 32,
+            "procedure": "MRI Scan",
+            "amount": 23104.56,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 06:53:28",
+            "fraud_probability": 0.055,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-50418",
+            "patient_age": 43,
+            "procedure": "Cataract Surgery",
+            "amount": 23050.0,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 06:34:28",
+            "fraud_probability": 0.061,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-30006",
+            "patient_age": 84,
+            "procedure": "Appendectomy",
+            "amount": 18625.76,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 06:28:28",
+            "fraud_probability": 0.297,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-83340",
+            "patient_age": 76,
+            "procedure": "Knee Replacement",
+            "amount": 2268.23,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 06:22:28",
+            "fraud_probability": 0.052,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-11077",
+            "patient_age": 80,
+            "procedure": "MRI Scan",
+            "amount": 20466.6,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 05:33:28",
+            "fraud_probability": 0.06,
+            "is_flagged": false,
+            "triggers_hit": [
+                "Close Proximity Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-75669",
+            "patient_age": 56,
+            "procedure": "Cataract Surgery",
+            "amount": 6605.7,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 05:00:28",
+            "fraud_probability": 0.953,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Close Proximity Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-80923",
+            "patient_age": 25,
+            "procedure": "Coronary Bypass",
+            "amount": 20197.26,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 04:39:28",
+            "fraud_probability": 0.952,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Treatment Date Validity",
+                "Distance Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-79457",
+            "patient_age": 41,
+            "procedure": "Chemotherapy",
+            "amount": 3806.55,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 04:27:28",
+            "fraud_probability": 0.209,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-60129",
+            "patient_age": 26,
+            "procedure": "Chemotherapy",
+            "amount": 15984.84,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 04:02:28",
+            "fraud_probability": 0.913,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Claim Reported Delay"
+            ]
+        },
+        {
+            "claim_id": "CLM-35015",
+            "patient_age": 28,
+            "procedure": "Coronary Bypass",
+            "amount": 10891.58,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 04:02:28",
+            "fraud_probability": 0.902,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Treatment Date Validity",
+                "Claim Count Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-95150",
+            "patient_age": 28,
+            "procedure": "MRI Scan",
+            "amount": 16627.77,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 03:33:28",
+            "fraud_probability": 0.276,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-89769",
+            "patient_age": 59,
+            "procedure": "Appendectomy",
+            "amount": 18276.06,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 03:29:28",
+            "fraud_probability": 0.069,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-18545",
+            "patient_age": 60,
+            "procedure": "MRI Scan",
+            "amount": 14992.52,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 03:15:28",
+            "fraud_probability": 0.398,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-16173",
+            "patient_age": 43,
+            "procedure": "Cataract Surgery",
+            "amount": 18739.52,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 03:13:28",
+            "fraud_probability": 0.012,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-47391",
+            "patient_age": 30,
+            "procedure": "Coronary Bypass",
+            "amount": 15071.61,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 02:40:28",
+            "fraud_probability": 0.231,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-64861",
+            "patient_age": 57,
+            "procedure": "Cataract Surgery",
+            "amount": 19239.26,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 02:26:28",
+            "fraud_probability": 0.708,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Treatment Date Validity",
+                "Hospital Days Trigger",
+                "Claim Amount Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-56225",
+            "patient_age": 46,
+            "procedure": "Knee Replacement",
+            "amount": 18333.99,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 02:23:28",
+            "fraud_probability": 0.388,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-23380",
+            "patient_age": 26,
+            "procedure": "Appendectomy",
+            "amount": 16949.19,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 01:43:28",
+            "fraud_probability": 0.298,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-72145",
+            "patient_age": 52,
+            "procedure": "Appendectomy",
+            "amount": 8830.74,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 01:35:28",
+            "fraud_probability": 0.287,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-95274",
+            "patient_age": 59,
+            "procedure": "Cataract Surgery",
+            "amount": 24329.35,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-15 00:46:28",
+            "fraud_probability": 0.176,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-14881",
+            "patient_age": 41,
+            "procedure": "Cataract Surgery",
+            "amount": 8275.82,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 00:44:28",
+            "fraud_probability": 0.04,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-89461",
+            "patient_age": 48,
+            "procedure": "Coronary Bypass",
+            "amount": 2192.32,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 00:37:28",
+            "fraud_probability": 0.265,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-34185",
+            "patient_age": 50,
+            "procedure": "Appendectomy",
+            "amount": 19920.23,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-15 00:22:28",
+            "fraud_probability": 0.259,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-82475",
+            "patient_age": 73,
+            "procedure": "Coronary Bypass",
+            "amount": 21266.74,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-15 00:21:28",
+            "fraud_probability": 0.375,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-44331",
+            "patient_age": 72,
+            "procedure": "Appendectomy",
+            "amount": 4634.6,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-15 00:19:28",
+            "fraud_probability": 0.111,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-17027",
+            "patient_age": 35,
+            "procedure": "Appendectomy",
+            "amount": 8377.2,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-15 00:08:28",
+            "fraud_probability": 0.298,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-11906",
+            "patient_age": 82,
+            "procedure": "Coronary Bypass",
+            "amount": 20554.86,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-14 23:55:28",
+            "fraud_probability": 0.351,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-89880",
+            "patient_age": 47,
+            "procedure": "Coronary Bypass",
+            "amount": 2671.28,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-14 23:42:28",
+            "fraud_probability": 0.219,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-55845",
+            "patient_age": 52,
+            "procedure": "Knee Replacement",
+            "amount": 19861.64,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-14 23:36:28",
+            "fraud_probability": 0.293,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-83451",
+            "patient_age": 79,
+            "procedure": "Chemotherapy",
+            "amount": 7662.01,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-14 23:26:28",
+            "fraud_probability": 0.097,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-30482",
+            "patient_age": 79,
+            "procedure": "Chemotherapy",
+            "amount": 11088.13,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-14 22:57:28",
+            "fraud_probability": 0.311,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-11794",
+            "patient_age": 38,
+            "procedure": "Coronary Bypass",
+            "amount": 8686.36,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-14 22:55:28",
+            "fraud_probability": 0.058,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-77611",
+            "patient_age": 29,
+            "procedure": "Chemotherapy",
+            "amount": 23794.7,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-14 22:49:28",
+            "fraud_probability": 0.106,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-36577",
+            "patient_age": 78,
+            "procedure": "MRI Scan",
+            "amount": 12040.21,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-14 22:48:28",
+            "fraud_probability": 0.224,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-76993",
+            "patient_age": 46,
+            "procedure": "Knee Replacement",
+            "amount": 15367.32,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-14 22:17:28",
+            "fraud_probability": 0.27,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-31983",
+            "patient_age": 55,
+            "procedure": "Appendectomy",
+            "amount": 1847.16,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-14 22:05:28",
+            "fraud_probability": 0.202,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-86040",
+            "patient_age": 25,
+            "procedure": "MRI Scan",
+            "amount": 20687.72,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-14 21:51:28",
+            "fraud_probability": 0.071,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-43447",
+            "patient_age": 85,
+            "procedure": "Knee Replacement",
+            "amount": 4431.29,
+            "hospital": "Hosp-D",
+            "timestamp": "2026-05-14 21:20:28",
+            "fraud_probability": 0.022,
+            "is_flagged": false,
+            "triggers_hit": [
+                "Distance Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-60441",
+            "patient_age": 52,
+            "procedure": "Appendectomy",
+            "amount": 22637.01,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-14 21:17:28",
+            "fraud_probability": 0.273,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-21351",
+            "patient_age": 63,
+            "procedure": "Appendectomy",
+            "amount": 18513.98,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-14 21:14:28",
+            "fraud_probability": 0.097,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-52878",
+            "patient_age": 54,
+            "procedure": "Coronary Bypass",
+            "amount": 19397.2,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-14 21:06:28",
+            "fraud_probability": 0.046,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-34560",
+            "patient_age": 71,
+            "procedure": "Appendectomy",
+            "amount": 15609.15,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-14 21:02:28",
+            "fraud_probability": 0.966,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Claim Amount Trigger",
+                "Treatment Date Validity",
+                "Age Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-77797",
+            "patient_age": 37,
+            "procedure": "Chemotherapy",
+            "amount": 15196.12,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-14 20:58:28",
+            "fraud_probability": 0.2,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-41626",
+            "patient_age": 69,
+            "procedure": "Appendectomy",
+            "amount": 9117.3,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-14 20:42:28",
+            "fraud_probability": 0.751,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Age Trigger",
+                "Claim Reported Delay",
+                "Distance Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-41758",
+            "patient_age": 41,
+            "procedure": "Chemotherapy",
+            "amount": 21561.99,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-14 20:35:28",
+            "fraud_probability": 0.208,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-52465",
+            "patient_age": 44,
+            "procedure": "Appendectomy",
+            "amount": 16404.51,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-14 20:32:28",
+            "fraud_probability": 0.396,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-39411",
+            "patient_age": 34,
+            "procedure": "Knee Replacement",
+            "amount": 7493.58,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-14 20:23:28",
+            "fraud_probability": 0.373,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-81313",
+            "patient_age": 38,
+            "procedure": "MRI Scan",
+            "amount": 9536.98,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-14 20:10:28",
+            "fraud_probability": 0.369,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-61589",
+            "patient_age": 48,
+            "procedure": "Coronary Bypass",
+            "amount": 16144.11,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-14 19:20:28",
+            "fraud_probability": 0.258,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-44696",
+            "patient_age": 36,
+            "procedure": "Chemotherapy",
+            "amount": 18436.73,
+            "hospital": "Hosp-C",
+            "timestamp": "2026-05-14 19:13:28",
+            "fraud_probability": 0.104,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-78005",
+            "patient_age": 67,
+            "procedure": "Appendectomy",
+            "amount": 23437.01,
+            "hospital": "Hosp-A",
+            "timestamp": "2026-05-14 19:11:28",
+            "fraud_probability": 0.819,
+            "is_flagged": true,
+            "triggers_hit": [
+                "Claim Count Trigger",
+                "Age Trigger",
+                "Claim Amount Trigger"
+            ]
+        },
+        {
+            "claim_id": "CLM-69280",
+            "patient_age": 81,
+            "procedure": "Cataract Surgery",
+            "amount": 18630.02,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-14 19:04:28",
+            "fraud_probability": 0.071,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-28184",
+            "patient_age": 69,
+            "procedure": "Cataract Surgery",
+            "amount": 12534.2,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-14 18:58:28",
+            "fraud_probability": 0.185,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-19004",
+            "patient_age": 39,
+            "procedure": "MRI Scan",
+            "amount": 5536.39,
+            "hospital": "Hosp-B",
+            "timestamp": "2026-05-14 18:46:28",
+            "fraud_probability": 0.398,
+            "is_flagged": false,
+            "triggers_hit": []
+        },
+        {
+            "claim_id": "CLM-48110",
+            "patient_age": 75,
+            "procedure": "Cataract Surgery",
+            "amount": 6019.03,
+            "hospital": "Hosp-E",
+            "timestamp": "2026-05-14 17:58:28",
+            "fraud_probability": 0.142,
+            "is_flagged": false,
+            "triggers_hit": []
+        }
+    ],
+    "summary": {
+        "total_evaluated": 15420,
+        "flagged_fraud": 2313,
+        "potential_savings": 4500000,
+        "active_model": "XGBoost + ADASYN"
+    }
+}
